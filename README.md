@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Estudiante de Ingeniería de Software · Desarrollo, datos e IA</b><br>
-  Buscando beca o prácticas profesionales · Calimaya, Estado de México
+  Calimaya, Estado de México
 </p>
 
 <p align="center">
@@ -21,21 +21,17 @@ sistema de control escolar), trabajé en equipos SCRUM con auditoría de QA y
 rediseñé un esquema de PostgreSQL. Desarrollo mis propios proyectos de principio
 a fin e integro IA (LLMs) en aplicaciones móviles y web.
 
-Busco una beca o prácticas donde pueda aportar y seguir aprendiendo, en
-desarrollo, datos o cualquier área de tecnología.
-
 ## 🚀 Proyectos destacados
 
-- **[EduCheck](ENLACE)**: app Android de control de asistencia escolar con geovalla,
+- **[EduCheck](https://github.com/JyhsKaiser/EduCheck)**: app Android de control de asistencia escolar con geovalla,
   cuatro roles, sincronización sin conexión y notificaciones push.
   `Kotlin` `Jetpack Compose` `Room` `Firebase` `Supabase`
-- **[AuraConnect](ENLACE)**: app móvil de chat con tutor de IA (Gemini),
+- **[AuraConnect](https://github.com/JyhsKaiser/auraconnect)**: app móvil de chat con tutor de IA (Gemini),
   notificaciones push y seguridad con JWT.
   `React Native` `Expo` `Supabase` `Gemini`
-- **[Orquestador distribuido de inferencia de IA](ENLACE)**: proyecto académico
+- **[Orquestador distribuido de inferencia de IA]**: proyecto académico
   con NSGA-II, tolerancia a fallas y consistencia eventual.
   `Python` `FastAPI` `pymoo` `React`
-- **[Portafolio personal](ENLACE)**: sitio con React, ES/EN y despliegue con GitHub Actions.
 
 ## 🛠️ Stack
 
