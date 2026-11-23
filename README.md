@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jyonhers">LinkedIn</a> ·
-  <a href="https://mango-ground-01f13d210.7.azurestaticapps.net/">Portafolio</a> ·
+  <!-- <a href="https://mango-ground-01f13d210.7.azurestaticapps.net/">Portafolio</a> · -->
   <a href="mailto:jyhskaiser@gmail.com">Correo</a>
 </p>
 
@@ -23,7 +23,6 @@ a fin e integro IA (LLMs) en aplicaciones móviles y web.
 
 Busco una beca o prácticas donde pueda aportar y seguir aprendiendo, en
 desarrollo, datos o cualquier área de tecnología.
-**Disponibilidad:** medio tiempo (remoto, sábados o 2 días entre semana).
 
 ## 🚀 Proyectos destacados
 
